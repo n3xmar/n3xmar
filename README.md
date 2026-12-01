@@ -9,7 +9,7 @@ The window shows the weather in Amman, the monitor lists recent commits, and the
 
 <img src="assets/stats.svg" width="100%" alt="4 projects, 4 CTFs played, 6 course completions">
 
-<img src="assets/quest.svg" width="100%" alt="Main quest: HTB CPTS. Working my way through the penetration testing path.">
+<img src="assets/quest.svg" width="100%" alt="Main quest: Splunk - Certified Cybersecurity Defense Analyst. Currently working my way toward the certification.">
 
 ### Projects
 
